@@ -1,0 +1,42 @@
+[
+  {
+    "username": "Jerome",
+    "amount": 50000.0,
+    "category": "Salary",
+    "t_type": "Income",
+    "description": "",
+    "date": "2025-11-18"
+  },
+  {
+    "username": "Jerome",
+    "amount": 12000.0,
+    "category": "Rent",
+    "t_type": "Expense",
+    "description": "house rent",
+    "date": "2025-11-18"
+  },
+  {
+    "username": "Jerome",
+    "amount": 2500.0,
+    "category": "Food",
+    "t_type": "Expense",
+    "description": "treat",
+    "date": "2025-11-18"
+  },
+  {
+    "username": "Jerome",
+    "amount": 1500.0,
+    "category": "Travel",
+    "t_type": "Expense",
+    "description": "trip",
+    "date": "2025-11-18"
+  },
+  {
+    "username": "Jerome",
+    "amount": 3000.0,
+    "category": "Salary",
+    "t_type": "Income",
+    "description": "part time job",
+    "date": "2025-11-18"
+  }
+]
